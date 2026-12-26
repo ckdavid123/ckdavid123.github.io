@@ -1227,3 +1227,5 @@ pubmatic.com, 159855, DIRECT, 5d62403b186f2ace
 triplelift.com, 14823-EB, RESELLER, 6c33edb13117fd86
 wortise.com, 4e1f190c-8ae6-4d6c-a83e-920444cb98e5, DIRECT
 
+vungle.com, 6b30263cae82ffc7c305c771, DIRECT, c107d686becd2d77
+liftoff.ai, 6b30263cae82ffc7c305c771, DIRECT, c107d686becd2d77
